@@ -7,6 +7,8 @@
 
 An identity-focused walkthrough of the NIST Risk Management Framework for a Moderate-impact system. Version 2.0 refocuses the original RMF case study on IAM risk and control: 7 identity risks were mapped to 12 NIST SP 800-53 Rev. 5 controls, each control was tested with SP 800-53A methods, and 4 findings were carried through a POA&M to an Authority to Operate (ATO) with conditions.
 
+**[View this project on my portfolio website](https://shaneebanks.com/#projects)**
+
 > **Fictional scenario.** Winterfell Cyber Solutions, WatchGuard, and all people, findings, and dates in this project are fictional and created for training purposes.
 
 ---
