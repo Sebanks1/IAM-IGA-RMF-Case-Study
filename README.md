@@ -21,6 +21,8 @@ An identity-focused walkthrough of the NIST Risk Management Framework for a Mode
 | [System Security Plan (Identity Controls)](WatchGuard_SSP_Identity_Controls.pdf) | 4 | Implementation statements and parameters for the 12 identity controls |
 | [Security Assessment Report (Identity Controls)](WatchGuard_SAR_Identity_Controls.pdf) | 5 | Test results, findings F-01 to F-04, and the assessor's recommendation |
 | [ATO Letter](WatchGuard_ATO_Letter.pdf) | 1 | Authority to Operate with conditions, signed by the Authorizing Official |
+| [Identity Risk Register](WatchGuard_Identity_Risk_Register.xlsx) | Excel | 7 identity risks with likelihood, impact, control test results, owners, and key risk indicators |
+| [Identity POA&M](WatchGuard_Identity_POAM.xlsx) | Excel | 4 open items with milestones and due dates, plus 1 closed item carried from version 1.0 |
 
 ---
 
